@@ -58,7 +58,7 @@
     "node-gyp": "^13.0.1",
     "node-xml": "^1.0.2",
     "prettier": "^3.9.5",
-    "sax": "^1.6.0",
+    "sax": "^2.0.0",
     "saxophone": "^0.8.0"
   },
   "engines": {
